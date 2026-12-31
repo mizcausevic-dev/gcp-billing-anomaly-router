@@ -52,8 +52,14 @@ This repo demonstrates the GCP billing-and-routing control-plane primitive for c
 
 ## CLI
 
+The package is not on npm. Clone the repository and run the CLI from the build:
+
 ```powershell
-npx gcp-billing-anomaly-router fixtures/gcp-billing-anomalies.json `
+git clone https://github.com/mizcausevic-dev/gcp-billing-anomaly-router.git
+cd gcp-billing-anomaly-router
+npm ci
+npm run build
+node dist/cli.js fixtures/gcp-billing-anomalies.json `
     --format json|markdown|summary `
     --now 2026-05-30T00:00:00Z `
     --stale-routing-after-hours 24 `
